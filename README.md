@@ -1,144 +1,216 @@
 
 <div align="center">
 
-<img src="assets/github-banner.png" width="100%" alt="Iker Salazar | Software Developer">
+<img src="assets/banner/github-banner.png" width="100%" alt="Iker Salazar - Software Developer"/>
 
-# IKER SALAZAR
+# Iker Salazar
 
-### SOFTWARE DEVELOPER · FULL STACK DEVELOPER
+### Software Developer · Full Stack Developer
 
 **Founder of IST — Integración de Servicios y Tecnologías**
 
-Building digital products, web platforms and technology-driven solutions.
+Construyo soluciones digitales que van más allá de resolver: diseño y desarrollo plataformas web, sistemas empresariales e integraciones tecnológicas que mejoran procesos y experiencias.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20my%20website-1268E8?style=for-the-badge&logo=vercel&logoColor=white)](https://ikersalazardev.vercel.app)
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ikerSL14-181717?style=flat&logo=github)](https://github.com/ikerSL14)
-
-</div>
-
----
-
-## About me
-
-I'm a **Software Developer and Computer Systems Engineer** from Tabasco, Mexico, and the founder of **IST (Integración de Servicios y Tecnologías)**.
-
-I design and develop websites, business platforms and custom software solutions, participating throughout the development lifecycle: from requirements analysis and architecture to implementation, integrations, deployment and maintenance.
-
-I believe technology should go beyond making things work. It should make them better.
-
-## What I do
-
-| Area | Focus |
-|:--|:--|
-| **Frontend Development** | Responsive websites, interfaces and web applications |
-| **Backend Development** | Business logic, APIs and custom systems |
-| **Data & Integrations** | Database architecture, third-party services and data processing |
-| **AI Integration** | Intelligent assistants and AI-powered application features |
-| **Infrastructure** | Deployment, cloud services and software distribution |
-
----
-
-## Tech Stack
-
-### Core Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,python,mysql,supabase,git,github,netlify,cloudflare,docker&perline=7" alt="Core technology stack">
+<a href="https://ikersalazardev.vercel.app">
+  <img src="https://img.shields.io/badge/PORTAFOLIO-Visita%20mi%20trabajo-1677ff?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/ikerSL14">
+  <img src="https://img.shields.io/badge/GITHUB-ikerSL14-161b22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/iker-ignacio-salazar-li%C3%A9vano-27817333b/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
 
-### Databases & Infrastructure
+---
 
-- MySQL · Supabase · PostgreSQL · Firebase
-- Git · GitHub · Netlify · Cloudflare · Vercel
-- Docker (Basic)
+## Sobre mí
 
-### AI & Intelligent Integrations
+Soy desarrollador de software e Ingeniero en Sistemas Computacionales, fundador de **IST (Integración de Servicios y Tecnologías)**.
 
-**API Integration:** OpenAI API
+Me especializo en diseñar y desarrollar soluciones tecnológicas a medida, desde sitios web y plataformas institucionales hasta sistemas empresariales e integraciones inteligentes.
 
-**AI Assistants & Development Tools:** ChatGPT · Claude · Gemini · DeepSeek
+Participo en las distintas etapas del desarrollo: análisis de requerimientos, arquitectura, desarrollo frontend y backend, integración de datos y servicios, despliegue y mantenimiento.
 
-### Additional Technologies
+Me interesa especialmente la integración de inteligencia artificial en aplicaciones reales, la automatización de procesos y el desarrollo de productos digitales con utilidad práctica.
 
-Django · Flask · Reflex · Flutter · Dart · Java · Kotlin · C# · C++ · Rust · R · Lovable.
+> Más allá de resolver, busco construir soluciones que evolucionen.
 
 ---
 
-## Featured Projects
+## Stack tecnológico
+
+### Stack principal
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Datos y servicios**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**Infraestructura y despliegue**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### Inteligencia artificial e integraciones
+
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+
+Integración de modelos de lenguaje, asistentes inteligentes, embeddings, búsqueda semántica y herramientas de asistencia al desarrollo.
+
+### Tecnologías adicionales
+
+**Frameworks:** Django, Flask, Reflex.
+
+**Desarrollo móvil:** Flutter, Dart.
+
+**Lenguajes:** Java, Kotlin, C#, C++, Rust, R.
+
+**Bases de datos y plataformas:** PostgreSQL, Firebase, Vercel.
+
+---
+
+## Proyectos destacados
 
 ### 01. HydroFlow Precision
 
-**React · Supabase · OpenAI API · R · NASA POWER**
+**Plataforma de análisis agroclimático e inteligencia artificial · SEDAFOP**
 
-An intelligent platform developed for SEDAFOP, integrating environmental data processing, vector embeddings and an AI-powered assistant.
+Sistema desarrollado para visualizar, procesar y consultar información agroclimática mediante herramientas de análisis de datos e inteligencia artificial.
 
-- React-based application development.
-- Supabase database and vector search integration.
-- OpenAI API integration for intelligent assistance.
-- Environmental data processing and sanitization using R and NASA POWER datasets.
+**Tecnologías:** React · Supabase · OpenAI API · R · NASA POWER.
 
-### 02. MILLA
+- Desarrollo de interfaz interactiva para visualización de información climática.
+- Integración de datos meteorológicos de NASA POWER y procesamiento mediante RStudio.
+- Limpieza y sanitización de datos para su análisis.
+- Integración de asistente inteligente mediante OpenAI API.
+- Implementación de embeddings y capacidades de búsqueda semántica mediante Supabase.
 
-**Google Authentication · Google Drive · Netlify · Cloudflare · AI**
-
-A private digital portal developed for an engineering and construction company.
-
-- Private user access and Google authentication.
-- Google Drive integration.
-- Hybrid deployment architecture using Netlify and Cloudflare.
-- Intelligent assistant integrated into the main page.
-
-### 03. UMID
-
-**Web Development · Dynamic Blog**
-
-Institutional website designed and developed from scratch.
-
-- Independent frontend and backend implementation.
-- Dynamic blog functionality.
-- Content management and institutional presentation.
-
-### 04. PerSysTec
-
-**Web Development · GitHub Releases · System Detection**
-
-Business website developed from scratch for a company with two branches in Tabasco.
-
-- Custom landing page development.
-- Intelligent remote-support download system.
-- Operating system and architecture detection.
-- Delivery of the appropriate and latest software release through GitHub and an automated agent.
-
-### 05. Nails Joseline
-
-**Web Development · Landing Page · UI/UX**
-
-A landing page focused on visual identity, digital presence and a different target audience.
-
-- Custom visual design.
-- Responsive interface.
-- Business-oriented digital presentation.
+<div align="center">
+  <img src="assets/projects/hydroflow.png" width="100%" alt="HydroFlow Precision"/>
+</div>
 
 ---
 
-## Currently focused on
+### 02. MILLA
 
-- Deepening my knowledge of React and modern frontend development.
-- Building scalable web platforms and business solutions.
-- Developing intelligent applications and API integrations.
-- Improving software architecture and deployment workflows.
+**Plataforma digital para ingeniería y construcción**
 
-## Let's connect
+Desarrollo de una plataforma institucional y portal privado para una empresa del sector de ingeniería y construcción.
 
-I'm always interested in building useful technology, collaborating on meaningful projects and exploring new opportunities.
+- Autenticación de usuarios mediante cuentas de Google.
+- Integración con Google Drive.
+- Arquitectura híbrida con Netlify y Cloudflare.
+- Integración de asistente inteligente en la página principal.
+- Desarrollo de herramientas digitales orientadas a la operación empresarial.
+
+<div align="center">
+  <img src="assets/projects/milla.png" width="100%" alt="MILLA Ingeniería y Construcción"/>
+</div>
+
+---
+
+### 03. UMID
+
+**Sitio web institucional**
+
+- Diseño y desarrollo completo del sitio web desde cero.
+- Implementación de blog dinámico.
+- Desarrollo independiente de la solución.
+
+---
+
+### 04. PerSysTec
+
+**Plataforma web y automatización de soporte técnico**
+
+- Diseño y desarrollo del sitio web desde cero.
+- Solución para un negocio con dos sucursales en Tabasco.
+- Implementación de un mecanismo inteligente para descargar herramientas de soporte remoto.
+- Detección automática del sistema operativo y arquitectura del equipo.
+- Obtención de la versión adecuada y más reciente del software mediante un agente integrado con GitHub.
+
+---
+
+### 05. Nails Joseline
+
+**Landing page · Nail Art**
+
+Desarrollo de una landing page orientada al sector de belleza, adaptando la experiencia visual, comunicación y presentación del servicio a un público diferente.
+
+---
+
+## Experiencia y desarrollo profesional
+
+**IST — Fundador y desarrollador de software**
+
+Dirección, diseño y desarrollo de proyectos tecnológicos. Creación de plataformas, sistemas empresariales e integraciones a medida.
+
+**PerSysTec — Desarrollo web y soporte técnico**
+
+Desarrollo de presencia digital, implementación de herramientas de soporte y soluciones para usuarios.
+
+**UMID — Desarrollo web**
+
+Diseño y desarrollo independiente de sitio institucional y blog dinámico.
+
+**CTI Soluciones**
+
+Participación en un entorno empresarial con capacidad operativa y proyectos en distintos estados.
+
+---
+
+## Competencias
+
+- Liderazgo y gestión de proyectos.
+- Resolución de problemas.
+- Pensamiento analítico.
+- Comunicación y trabajo en equipo.
+- Adaptabilidad y aprendizaje continuo.
+- Ética y responsabilidad profesional.
+- Negociación y orientación a resultados.
+
+---
+
+## Actividad en GitHub
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Explore%20my%20Portfolio-1268E8?style=for-the-badge&logo=vercel&logoColor=white)](https://ikersalazardev.vercel.app)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ikerSL14&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="Estadísticas de GitHub"/>
 
-**Building solutions. Going beyond solving.**
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikerSL14&layout=compact&theme=transparent&hide_border=true" alt="Lenguajes más utilizados"/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=ikerSL14&theme=transparent&hide_border=true" alt="GitHub streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Más allá de resolver.
+
+**Diseño · Desarrollo · Evolución**
+
+<a href="https://ikersalazardev.vercel.app">ikersalazardev.vercel.app</a>
 
 </div>

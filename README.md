@@ -1,13 +1,19 @@
 
 <div align="center">
 
+<img src="assets/github-banner.png" width="100%" alt="Iker Salazar | Software Developer">
+
 # IKER SALAZAR
 
-### Software Developer · Full Stack Developer · Founder of IST
+### SOFTWARE DEVELOPER · FULL STACK DEVELOPER
+
+**Founder of IST — Integración de Servicios y Tecnologías**
 
 Building digital products, web platforms and technology-driven solutions.
 
-[Portfolio](https://ikersalazardev.vercel.app) · [IST](https://istmx.com) · [Email](mailto:ikersalazarliev@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20my%20website-1268E8?style=for-the-badge&logo=vercel&logoColor=white)](https://ikersalazardev.vercel.app)
+
+[![GitHub](https://img.shields.io/badge/GitHub-ikerSL14-181717?style=flat&logo=github)](https://github.com/ikerSL14)
 
 </div>
 
@@ -15,89 +21,124 @@ Building digital products, web platforms and technology-driven solutions.
 
 ## About me
 
-I'm a Software Developer and Computer Systems Engineer based in Tabasco, Mexico.
+I'm a **Software Developer and Computer Systems Engineer** from Tabasco, Mexico, and the founder of **IST (Integración de Servicios y Tecnologías)**.
 
-I founded **IST (Integración de Servicios y Tecnologías)** in 2024 to build technology solutions for businesses, institutions and professionals.
+I design and develop websites, business platforms and custom software solutions, participating throughout the development lifecycle: from requirements analysis and architecture to implementation, integrations, deployment and maintenance.
 
-I work across the development lifecycle, from understanding requirements and designing solutions to development, API integrations, deployment and maintenance.
-
-I enjoy solving problems, building useful products and turning ideas into working technology.
+I believe technology should go beyond making things work. It should make them better.
 
 ## What I do
 
-- Full-stack web development and custom platforms.
-- Business systems and digital solutions.
-- API integrations, databases and cloud services.
-- AI-powered features and intelligent assistants.
-- Deployment, infrastructure and technical support.
+| Area | Focus |
+|:--|:--|
+| **Frontend Development** | Responsive websites, interfaces and web applications |
+| **Backend Development** | Business logic, APIs and custom systems |
+| **Data & Integrations** | Database architecture, third-party services and data processing |
+| **AI Integration** | Intelligent assistants and AI-powered application features |
+| **Infrastructure** | Deployment, cloud services and software distribution |
 
-## Tech stack
+---
 
-**Frontend**
+## Tech Stack
 
-HTML5 · CSS3 · JavaScript · React · Tailwind CSS
+### Core Technologies
 
-**Backend**
+<div align="center">
 
-PHP · Python
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,python,mysql,supabase,git,github,netlify,cloudflare,docker&perline=7" alt="Core technology stack">
 
-**Databases & Services**
+</div>
 
-MySQL · Supabase · PostgreSQL · Firebase
+### Databases & Infrastructure
 
-**Infrastructure & Tools**
+- MySQL · Supabase · PostgreSQL · Firebase
+- Git · GitHub · Netlify · Cloudflare · Vercel
+- Docker (Basic)
 
-Git · GitHub · Netlify · Cloudflare · Docker (Basic)
+### AI & Intelligent Integrations
 
-**AI Integration**
+**API Integration:** OpenAI API
 
-OpenAI API · AI assistants · API-driven workflows
+**AI Assistants & Development Tools:** ChatGPT · Claude · Gemini · DeepSeek
 
-## Selected projects
+### Additional Technologies
 
-### HydroFlow Precision
+Django · Flask · Reflex · Flutter · Dart · Java · Kotlin · C# · C++ · Rust · R · Lovable.
 
-An intelligent platform developed with React and Supabase, integrating OpenAI-powered assistance and vector embeddings. Includes environmental data processing using R and NASA POWER datasets for SEDAFOP.
+---
 
-### MILLA
+## Featured Projects
 
-A private project portal for an engineering and construction company, featuring Google authentication, Google Drive integration, hybrid Netlify and Cloudflare infrastructure, and an intelligent assistant.
+### 01. HydroFlow Precision
 
-### PerSysTec
+**React · Supabase · OpenAI API · R · NASA POWER**
 
-A website developed from scratch, including an intelligent remote-support download system that identifies the user's operating system and architecture to provide the appropriate software release.
+An intelligent platform developed for SEDAFOP, integrating environmental data processing, vector embeddings and an AI-powered assistant.
 
-### UMID
+- React-based application development.
+- Supabase database and vector search integration.
+- OpenAI API integration for intelligent assistance.
+- Environmental data processing and sanitization using R and NASA POWER datasets.
 
-A website designed and developed from scratch, featuring a dynamic blog and content management capabilities.
+### 02. MILLA
 
-### Nails Joseline
+**Google Authentication · Google Drive · Netlify · Cloudflare · AI**
+
+A private digital portal developed for an engineering and construction company.
+
+- Private user access and Google authentication.
+- Google Drive integration.
+- Hybrid deployment architecture using Netlify and Cloudflare.
+- Intelligent assistant integrated into the main page.
+
+### 03. UMID
+
+**Web Development · Dynamic Blog**
+
+Institutional website designed and developed from scratch.
+
+- Independent frontend and backend implementation.
+- Dynamic blog functionality.
+- Content management and institutional presentation.
+
+### 04. PerSysTec
+
+**Web Development · GitHub Releases · System Detection**
+
+Business website developed from scratch for a company with two branches in Tabasco.
+
+- Custom landing page development.
+- Intelligent remote-support download system.
+- Operating system and architecture detection.
+- Delivery of the appropriate and latest software release through GitHub and an automated agent.
+
+### 05. Nails Joseline
+
+**Web Development · Landing Page · UI/UX**
 
 A landing page focused on visual identity, digital presence and a different target audience.
 
-### More projects
+- Custom visual design.
+- Responsive interface.
+- Business-oriented digital presentation.
 
-Explore my portfolio for additional projects, development experience and technical work.
+---
 
 ## Currently focused on
 
-- Building scalable web platforms.
 - Deepening my knowledge of React and modern frontend development.
+- Building scalable web platforms and business solutions.
 - Developing intelligent applications and API integrations.
 - Improving software architecture and deployment workflows.
 
 ## Let's connect
 
-I'm open to interesting projects, professional opportunities and collaborations.
-
-- **Portfolio:** https://ikersalazardev.vercel.app
-- **IST:** https://istmx.com
-- **Email:** ikersalazarliev@gmail.com
-
----
+I'm always interested in building useful technology, collaborating on meaningful projects and exploring new opportunities.
 
 <div align="center">
 
-**Building solutions. Opening paths. Going beyond solving.**
+[![Portfolio](https://img.shields.io/badge/Explore%20my%20Portfolio-1268E8?style=for-the-badge&logo=vercel&logoColor=white)](https://ikersalazardev.vercel.app)
+
+**Building solutions. Going beyond solving.**
 
 </div>
